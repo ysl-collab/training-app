@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "trainbook-32cb1",
+          "appId": "1:1022368006392:android:3d8c9c0c628a0d23f47b0d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "trainbook-32cb1",
+          "configurations": {
+            "android": "1:1022368006392:android:3d8c9c0c628a0d23f47b0d",
+            "ios": "1:1022368006392:ios:cb4f50c614432156f47b0d"
+          }
+        }
+      }
+    }
+  }
+}

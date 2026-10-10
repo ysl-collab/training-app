@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "1022368006392",
+    "project_id": "trainbook-32cb1",
+    "storage_bucket": "trainbook-32cb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022368006392:android:3d8c9c0c628a0d23f47b0d",
+        "android_client_info": {
+          "package_name": "com.example.training_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022368006392-8iigsebjvkfuui8te0897u1b9i7n1mkv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.training_app",
+            "certificate_hash": "a17db4e5ce143f22555924e64af58e0c233e424e"
+          }
+        },
+        {
+          "client_id": "1022368006392-uosbp554vt5h5rm5aeda924tpfdgrd1m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxbkh1j-9tBh1bOE1KvfPnAERzJu9JLS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022368006392-uosbp554vt5h5rm5aeda924tpfdgrd1m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1022368006392-p7hr24fejcv6no7hg9a1bs7f0aknfsfg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.yunusov.trainingapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022368006392:android:fdb73c3aa1fb61bbf47b0d",
+        "android_client_info": {
+          "package_name": "com.yunusov.trainingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022368006392-uosbp554vt5h5rm5aeda924tpfdgrd1m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxbkh1j-9tBh1bOE1KvfPnAERzJu9JLS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022368006392-uosbp554vt5h5rm5aeda924tpfdgrd1m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1022368006392-p7hr24fejcv6no7hg9a1bs7f0aknfsfg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.yunusov.trainingapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
